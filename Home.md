@@ -287,20 +287,3 @@ See the [[LICENSE](https://github.com/OR-6/OpenVault/blob/main/LICENSE)](https:/
 ---
 
 *Last updated: August 10, 2025*
-
-```
-
----
-
-I kept it **formal and clean**, and linked to your other wiki pages (Security, Contributing) in a way GitHub Wiki will render correctly.  
-
-If you want, I can now also make **separate wiki pages** for:
-- **Installation**
-- **Security**
-- **Usage**
-- **Configuration**
-
-…so that your GitHub Wiki has multiple interlinked pages instead of one long one. That makes it more professional and navigable.  
-
-Do you want me to prepare those extra wiki pages as well?
-```
